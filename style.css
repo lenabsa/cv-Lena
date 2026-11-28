@@ -272,3 +272,13 @@ section[id],
 main[id] {
   scroll-margin-top: 84px;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #3730a3 !important;
+  outline-offset: 3px !important;
+  border-radius: 4px;
+}
