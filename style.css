@@ -219,3 +219,51 @@ textarea:focus-visible,
     max-height: 56px;
   }
 }
+
+/* Rectangles langues en bas */
+.langues-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.langue-box {
+  background-color: #f8fafc;
+  border: 1.5px solid #c7d2fe;
+  border-radius: 12px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.04);
+}
+
+.langue-nom {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.langue-niveau {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #3730a3;
+  background-color: #e0e7ff;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .langues-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .langues-grid {
+    grid-template-columns: 1fr;
+  }
+}
