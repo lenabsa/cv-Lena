@@ -123,20 +123,21 @@ textarea:focus-visible,
 
 .logos-grid {
   width: 100%;
-  max-width: 380px;
-  background: #ffffff;
+  max-width: 360px;
+  background-color: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 20px;
   box-shadow: 0 8px 20px rgba(17, 24, 39, 0.06);
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   align-items: center;
   justify-items: center;
 }
 
 .logos-grid.logos-1 {
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .logos-grid.logos-multi {
@@ -144,12 +145,15 @@ textarea:focus-visible,
 }
 
 .logos-grid img {
-  max-width: 100%;
-  max-height: 88px;
+  display: block;
   width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: 76px;
   object-fit: contain;
-  display: block;
+  border: none;
+  box-shadow: none;
+  border-radius: 6px;
 }
 
 /* Alternance */
@@ -208,5 +212,9 @@ textarea:focus-visible,
   .logos-grid {
     margin-top: 16px;
     max-width: 100%;
+  }
+
+  .logos-grid img {
+    max-height: 64px;
   }
 }
