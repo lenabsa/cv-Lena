@@ -267,3 +267,8 @@ textarea:focus-visible,
     grid-template-columns: 1fr;
   }
 }
+
+section[id],
+main[id] {
+  scroll-margin-top: 84px;
+}
